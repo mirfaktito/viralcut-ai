@@ -1,0 +1,12 @@
+.venv/
+venv/
+__pycache__/
+Projects/downloads/
+Projects/temp/
+logs/
+models/
+database.db
+settings.json
+youtube_accounts.json
+youtube_token.json
+topic_cache.json
